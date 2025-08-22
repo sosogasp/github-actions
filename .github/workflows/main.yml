@@ -1,0 +1,14 @@
+name: Hello World
+
+on: [push]
+
+jobs:
+
+  say-hello:
+
+    runs-on: ubuntu-latest
+    steps:
+      - name: prints a message on console
+      run: echo "Hello World! This is my first GitHub Action!"
+      - name: prints a second message
+      run: echo "See you on the next automation!"
